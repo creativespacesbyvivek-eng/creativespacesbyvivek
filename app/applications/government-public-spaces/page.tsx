@@ -4,7 +4,7 @@ import { Navbar } from '@/components/navbar'
 import { Footer } from '@/components/contact'
 
 export const metadata: Metadata = {
-  title: 'Government / Public Spaces | Vivek Ranganath',
+  title: 'Government / Public Spaces | Creative Spaces',
   description:
     'Public sculptures, monuments and site-specific installations created for civic buildings, open spaces, institutions and communities.',
 }

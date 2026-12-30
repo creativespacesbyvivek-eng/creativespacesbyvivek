@@ -4,7 +4,7 @@ import { Navbar } from '@/components/navbar'
 import { Footer } from '@/components/contact'
 
 export const metadata: Metadata = {
-  title: 'Commercial Developments | Vivek Ranganath',
+  title: 'Commercial Developments | Creative Spaces',
   description:
     'Public art, murals and site-responsive installations created to establish identity across commercial, mixed-use and workplace environments.',
 }

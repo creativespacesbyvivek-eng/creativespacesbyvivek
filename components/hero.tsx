@@ -20,7 +20,7 @@ export function Hero() {
     <section
       id="home"
       aria-labelledby="hero-title"
-      className="mt-20 grid min-h-[calc(100dvh-5rem)] grid-cols-1 bg-ivory md:grid-cols-[44%_56%] lg:h-[calc(100dvh-5rem)] lg:grid-cols-[34%_66%]"
+      className="mt-[72px] grid min-h-[calc(100dvh-72px)] grid-cols-1 bg-ivory md:mt-[92px] md:min-h-[calc(100dvh-92px)] md:grid-cols-[44%_56%] lg:h-[calc(100dvh-92px)] lg:grid-cols-[34%_66%]"
     >
       <motion.div
         {...fade(0.12)}
@@ -28,31 +28,39 @@ export function Hero() {
       >
         <div className="w-full">
           <p className="text-[0.68rem] font-medium tracking-[0.2em] text-charcoal/75 uppercase">
-            Visual Artist · Art Consultant · Designer
+            Art · Architecture · Creative Installations
           </p>
 
-          <h1 id="hero-title" className="mt-7 font-serif text-[3.5rem] font-medium leading-[0.9] text-charcoal sm:text-[4rem] md:text-[3.5rem] lg:text-[3.75rem] xl:text-[5rem] 2xl:text-[5.375rem]">
-            Vivek
+          <h1 id="hero-title" className="mt-7 font-serif text-[3.25rem] font-medium leading-[0.92] text-charcoal sm:text-[3.5rem] md:text-[3.25rem] lg:text-[3.5rem] xl:text-[4.25rem] 2xl:text-[4.75rem]">
+            Transforming Spaces
             <br />
-            <span className="whitespace-nowrap italic">Ranganath</span>
+            <span className="whitespace-nowrap italic">Through Art.</span>
           </h1>
 
           <div className="mt-5 flex items-center gap-3">
             <span aria-hidden="true" className="h-px w-8 shrink-0 bg-bronze" />
-            <p className="text-[0.66rem] font-medium tracking-[0.18em] text-charcoal uppercase">Contemporary Artist</p>
+            <p className="text-[0.66rem] font-medium tracking-[0.18em] text-charcoal uppercase">Creative Spaces</p>
           </div>
 
           <p className="mt-6 max-w-[25.625rem] text-justify text-base leading-[1.55] font-medium text-charcoal/80 md:text-[1.0625rem]">
-            Creating site-specific sculptures, murals and art installations for architecture, hospitality, corporate and luxury developments.
+            Creative Spaces is an independent art and creative studio creating site-specific sculptures, murals and art installations for architecture, hospitality, corporate and luxury developments.
           </p>
 
-          <a
-            href="#projects"
-            className="mt-7 inline-flex h-[52px] w-[196px] items-center justify-between bg-charcoal px-5 text-[0.65rem] font-medium tracking-[0.17em] text-paper uppercase transition-colors hover:bg-bronze"
-          >
-            View Projects
-            <ArrowRight size={16} strokeWidth={1.5} aria-hidden="true" />
-          </a>
+          <div className="mt-7 flex flex-wrap gap-3">
+            <a
+              href="#projects"
+              className="inline-flex h-[52px] w-[196px] items-center justify-between bg-charcoal px-5 text-[0.65rem] font-medium tracking-[0.17em] text-paper uppercase transition-colors hover:bg-bronze"
+            >
+              Explore Our Projects
+              <ArrowRight size={16} strokeWidth={1.5} aria-hidden="true" />
+            </a>
+            <a
+              href="#contact"
+              className="inline-flex h-[52px] items-center border border-charcoal/25 px-5 text-[0.65rem] font-medium tracking-[0.17em] text-charcoal uppercase transition-colors hover:border-bronze hover:text-bronze"
+            >
+              Work With Us
+            </a>
+          </div>
 
           <dl className="mt-8 grid grid-cols-3 border-y border-charcoal/15 py-3">
             {heroStats.map((stat) => (

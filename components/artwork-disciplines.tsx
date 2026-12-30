@@ -4,13 +4,13 @@ import { Reveal } from './reveal'
 
 export function ArtworkDisciplines() {
   return (
-    <section id="artworks" aria-labelledby="artworks-title" className="border-t border-charcoal/10 bg-paper py-16 md:py-24">
+    <section id="services" aria-labelledby="artworks-title" className="border-t border-charcoal/10 bg-paper py-16 md:py-24">
       <div className="mx-auto max-w-[1600px] px-5 md:px-10 xl:px-14">
         <header className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(280px,420px)] lg:items-end">
           <Reveal>
-            <p className="eyebrow text-bronze">Artistic Disciplines</p>
+            <p className="eyebrow text-bronze">Creative Services</p>
             <h2 id="artworks-title" className="mt-4 font-serif text-[clamp(2.5rem,4.6vw,4.25rem)] leading-[0.98] font-normal text-charcoal text-balance">
-              Art Beyond <span className="italic text-bronze">Boundaries.</span>
+              Art Made for <span className="italic text-bronze">Place.</span>
             </h2>
           </Reveal>
           <Reveal delay={0.1}>
@@ -19,6 +19,22 @@ export function ArtworkDisciplines() {
             </p>
           </Reveal>
         </header>
+
+        <ul className="mt-10 grid border-y border-charcoal/15 sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            'Site-Specific Sculptures',
+            'Architectural Murals',
+            'Art Installations',
+            'Spatial Art & Design',
+            'Art Consultancy',
+            'Bespoke Creative Projects',
+          ].map((service, index) => (
+            <li key={service} className="flex items-center gap-4 border-b border-charcoal/10 px-4 py-5 text-sm font-medium text-charcoal last:border-b-0 sm:nth-[2n]:border-l lg:nth-[3n]:border-l">
+              <span className="eyebrow text-[0.625rem] text-bronze">{String(index + 1).padStart(2, '0')}</span>
+              {service}
+            </li>
+          ))}
+        </ul>
 
         <div className="mt-10 grid gap-x-5 gap-y-10 md:mt-14 md:grid-cols-2 lg:gap-x-8 lg:gap-y-14">
           {artworkCategories.map((category, index) => (

@@ -343,7 +343,7 @@ export function ClubhousesPage() {
               Bespoke murals, paintings and sculptures created in dialogue with architecture, interiors and the people who use the space.
             </p>
             <CtaLink href="/#contact" variant="solid-light" className="mt-6 min-h-[50px] px-5 text-[0.625rem]">
-              Discuss a Project
+              Enquire About a Project
             </CtaLink>
           </div>
         </div>

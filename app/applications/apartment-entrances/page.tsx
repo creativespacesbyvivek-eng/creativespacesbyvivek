@@ -4,7 +4,7 @@ import { Navbar } from '@/components/navbar'
 import { Footer } from '@/components/contact'
 
 export const metadata: Metadata = {
-  title: 'Apartment Entrances | Vivek Ranganath',
+  title: 'Apartment Entrances | Creative Spaces',
   description:
     'Thoughtful murals, paintings and sculptural works designed to give apartment entrances a distinct sense of arrival, identity and character.',
 }

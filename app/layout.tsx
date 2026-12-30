@@ -17,15 +17,16 @@ const inter = Inter({
   display: 'swap',
 })
 
-const title = 'Vivek Ranganath — Contemporary Artist | Sculptures, Murals & Art Installations'
+const title = 'Creative Spaces | Art, Architecture & Creative Installations'
 const description =
-  'Vivek Ranganath is a contemporary artist creating site-specific sculptures, murals and art installations for architecture, hospitality, corporate and luxury developments.'
+  'Creative Spaces is an independent art and creative studio specializing in site-specific sculptures, architectural murals and bespoke art installations for luxury, hospitality, corporate and architectural environments.'
 
 export const metadata: Metadata = {
   title,
   description,
   generator: 'v0.app',
   keywords: [
+    'Creative Spaces',
     'Vivek Ranganath',
     'contemporary artist',
     'site-specific sculpture',
@@ -40,14 +41,14 @@ export const metadata: Metadata = {
     description,
     type: 'website',
     locale: 'en_IN',
-    siteName: 'Vivek Ranganath',
-    images: [{ url: '/images/hero.png', width: 1536, height: 1024, alt: 'Site-specific artwork in an architectural setting' }],
+    siteName: 'Creative Spaces',
+    images: [{ url: '/images/creative-spaces-gold-corner-logo.png', width: 2070, height: 760, alt: 'Creative Spaces logo' }],
   },
   twitter: {
     card: 'summary_large_image',
     title,
     description,
-    images: ['/images/hero.png'],
+    images: ['/images/creative-spaces-gold-corner-logo.png'],
   },
   icons: {
     icon: [

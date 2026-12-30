@@ -4,7 +4,7 @@ import { Navbar } from '@/components/navbar'
 import { Footer } from '@/components/contact'
 
 export const metadata: Metadata = {
-  title: 'Resorts | Vivek Ranganath',
+  title: 'Resorts | Creative Spaces',
   description:
     'Site-specific murals, sculptures and spatial artworks created for resorts where architecture, nature and hospitality come together.',
 }

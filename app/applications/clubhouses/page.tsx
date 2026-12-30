@@ -4,7 +4,7 @@ import { Navbar } from '@/components/navbar'
 import { Footer } from '@/components/contact'
 
 export const metadata: Metadata = {
-  title: 'Clubhouses | Vivek Ranganath',
+  title: 'Clubhouses | Creative Spaces',
   description:
     'Bespoke murals, paintings and sculptural works for premium clubhouses, lounges and shared social spaces.',
 }

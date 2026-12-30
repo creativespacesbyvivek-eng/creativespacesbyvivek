@@ -5,8 +5,8 @@ import { Footer } from '@/components/contact'
 import { artworkCategories } from '@/data/site'
 
 export const metadata: Metadata = {
-  title: 'Canvas Paintings | Vivek Ranganath',
-  description: 'Original canvas paintings by Vivek Ranganath, exploring texture, gesture, color and contemporary artistic expression.',
+  title: 'Canvas Paintings | Creative Spaces',
+  description: 'Original canvas paintings by Creative Spaces, exploring texture, gesture, color and contemporary artistic expression.',
 }
 
 export default function CanvasPaintingsRoute() {

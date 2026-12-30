@@ -431,7 +431,7 @@ export function ApartmentEntrancesPage() {
             Looking to bring a bespoke artwork, mural or sculptural installation into a residential development?
           </p>
           <CtaLink href="/#contact" variant="solid-light" className="mt-6 w-fit min-h-[50px] px-5 text-[0.625rem]">
-            Discuss a Project
+            Enquire About a Project
           </CtaLink>
         </div>
         <SceneImage

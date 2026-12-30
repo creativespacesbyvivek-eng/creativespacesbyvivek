@@ -28,7 +28,7 @@ export function Approach() {
                 experience the space.
               </p>
               <p>
-                Through site-specific thinking, Vivek creates works that feel integrated, meaningful and enduring.
+                At Creative Spaces, site-specific thinking connects artistic vision with the architecture, material and people of each place.
               </p>
             </div>
           </Reveal>
@@ -75,7 +75,7 @@ export function Process() {
           </Reveal>
         </div>
 
-        <ol className="mt-16 grid border-t border-paper/20 md:mt-24 md:grid-cols-5">
+        <ol className="mt-16 grid border-t border-paper/20 md:mt-24 md:grid-cols-3 lg:grid-cols-6">
           {processSteps.map((step, i) => (
             <li
               key={step.number}

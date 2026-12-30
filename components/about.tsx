@@ -34,22 +34,24 @@ export function About() {
               id="about-section-title"
               className="w-fit border-b border-bronze/60 pb-2 font-serif text-[2rem] leading-none font-normal text-charcoal md:text-[2.125rem]"
             >
-              About
+              About Creative Spaces
             </h2>
             <h3
               id="about-title"
               className="mt-8 max-w-[18ch] font-serif text-[2.75rem] leading-[0.98] font-normal text-charcoal text-balance lg:text-[clamp(3.625rem,4.4vw,4.5rem)]"
             >
-              An Artist
+              Where Art Meets
               <br />
-              <em className="text-bronze">for</em> Living Spaces
+              <em className="text-bronze">Architecture.</em>
             </h3>
             <p className="mt-7 max-w-[640px] text-justify hyphens-auto text-[1rem] leading-[1.55] font-medium text-warm-grey md:text-[1.0625rem]">
-              Vivek Ranganath is a visual artist, art consultant and designer based in Bengaluru, India. His practice
-              spans <strong className="font-semibold text-charcoal">paintings, murals, sculpture</strong> and{' '}
-              <strong className="font-semibold text-charcoal">spatial art</strong>, bringing traditional influences into
-              contemporary spaces. His approach begins with a space&apos;s character: its materials, movement and light.
-              Each commission grows from that reading, bringing a distinct artistic presence to its surroundings.
+              Creative Spaces brings together artistic vision, thoughtful design and spatial storytelling to create meaningful experiences within built environments. From bespoke sculptures and architectural murals to large-scale installations, we collaborate with architects, designers, developers and businesses to transform spaces through art.
+            </p>
+            <p className="mt-5 max-w-[640px] font-serif text-xl text-charcoal">
+              Vivek Ranganath
+            </p>
+            <p className="mt-1 eyebrow text-[0.625rem] text-bronze">
+              Founder &amp; Creative Director
             </p>
             <CtaLink href="#projects" variant="text" className="mt-7 min-h-10 w-fit gap-2 px-0 py-2 text-[0.6875rem]">
               Explore Selected Work

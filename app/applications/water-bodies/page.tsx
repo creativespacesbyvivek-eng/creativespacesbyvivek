@@ -4,7 +4,7 @@ import { Navbar } from '@/components/navbar'
 import { Footer } from '@/components/contact'
 
 export const metadata: Metadata = {
-  title: 'Water Bodies | Vivek Ranganath',
+  title: 'Water Bodies | Creative Spaces',
   description:
     'Sculptures, fountains and site-responsive installations created for pools, ponds, courtyards and water landscapes.',
 }

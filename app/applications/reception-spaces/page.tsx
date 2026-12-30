@@ -4,7 +4,7 @@ import { Navbar } from '@/components/navbar'
 import { Footer } from '@/components/contact'
 
 export const metadata: Metadata = {
-  title: 'Reception Spaces | Vivek Ranganath',
+  title: 'Reception Spaces | Creative Spaces',
   description:
     'Murals, sculptures and spatial artworks created to give reception areas a clear identity, a memorable welcome and an enduring sense of arrival.',
 }

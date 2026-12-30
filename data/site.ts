@@ -11,7 +11,7 @@ export const contact = {
   phoneDisplay: '+91 988 613 1904',
   phoneHref: 'tel:+919886131904',
   whatsappHref: 'https://wa.me/919886131904',
-  email: 'hello@vivekranganath.com',
+  email: 'hello@creativespace.studio',
   location: 'Bengaluru, India',
   // TODO: replace with verified profile URLs
   linkedin: 'https://www.linkedin.com/',
@@ -21,7 +21,7 @@ export const contact = {
 export const navItems = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
-  { label: 'Artwork', href: '#artworks' },
+  { label: 'Services', href: '#services' },
   { label: 'Projects', href: '#projects' },
   { label: 'Applications', href: '#applications' },
   { label: 'Approach', href: '#approach' },
@@ -145,7 +145,7 @@ export const images = {
   about: '/images/about-artwork-final.png',
   portrait: '/images/artist-portrait.png',
   approach: '/images/approach.png',
-  logo: '/images/logo.svg',
+  logo: '/images/creative-spaces-gold-corner-logo.png',
 }
 
 export const heroStats = [
@@ -277,11 +277,12 @@ export const applications: Application[] = [
 ]
 
 export const processSteps = [
-  { number: '01', title: 'Understand', detail: 'Space · Purpose · Context' },
-  { number: '02', title: 'Conceptualise', detail: 'Ideas · Visual Direction' },
-  { number: '03', title: 'Develop', detail: 'Materials · Form · Finish' },
-  { number: '04', title: 'Create', detail: 'Fabrication · Execution' },
-  { number: '05', title: 'Install', detail: 'On-site Placement · Final Detailing' },
+  { number: '01', title: 'Understand', detail: 'Understanding the Space' },
+  { number: '02', title: 'Conceptualise', detail: 'Concept & Creative Direction' },
+  { number: '03', title: 'Develop', detail: 'Design Development' },
+  { number: '04', title: 'Explore', detail: 'Material & Artistic Exploration' },
+  { number: '05', title: 'Create', detail: 'Execution & Installation' },
+  { number: '06', title: 'Deliver', detail: 'Final Project Delivery' },
 ]
 
 /**

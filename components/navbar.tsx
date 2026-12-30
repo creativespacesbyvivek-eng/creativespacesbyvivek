@@ -34,9 +34,20 @@ export function Navbar({ homePath = '' }: { homePath?: string }) {
         scrolled || open ? 'border-b border-charcoal/10 bg-ivory/95 backdrop-blur-sm' : 'border-b border-transparent bg-ivory',
       )}
     >
-      <div className="mx-auto flex h-20 max-w-[1600px] items-center justify-between gap-6 px-5 md:px-10">
-        <a href={homeAnchor('#home')} className="shrink-0" aria-label="Vivek Ranganath — back to top">
-          <Image src={images.logo} alt="Vivek Ranganath" width={437} height={103} priority className="h-8 w-auto md:h-9" />
+      <div className="mx-auto flex h-[72px] max-w-[1600px] items-center justify-between gap-4 px-5 md:h-[92px] md:px-10">
+        <a
+          href={homeAnchor('#home')}
+          className="flex h-full w-[150px] shrink-0 items-center md:w-[220px]"
+          aria-label="Creative Spaces — back to top"
+        >
+          <Image
+            src={images.logo}
+            alt="Creative Spaces"
+            width={2070}
+            height={760}
+            priority
+            className="h-[54px] w-[150px] object-contain object-left md:h-[78px] md:w-[220px]"
+          />
         </a>
 
         <nav aria-label="Primary" className="hidden xl:block">
@@ -53,7 +64,7 @@ export function Navbar({ homePath = '' }: { homePath?: string }) {
 
         <div className="flex items-center gap-3">
           <CtaLink href={homeAnchor('#contact')} className="hidden md:inline-flex">
-            Discuss a Project
+            Enquire About a Project
           </CtaLink>
           <button
             type="button"
@@ -76,7 +87,7 @@ export function Navbar({ homePath = '' }: { homePath?: string }) {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.4 }}
-            className="fixed inset-x-0 top-20 bottom-0 overflow-y-auto bg-ivory xl:hidden"
+            className="fixed inset-x-0 top-[72px] bottom-0 overflow-y-auto bg-ivory md:top-[92px] xl:hidden"
           >
             <nav aria-label="Mobile" className="flex min-h-full flex-col justify-between px-5 pt-8 pb-10 md:px-10">
               <ul className="flex flex-col">
@@ -94,7 +105,7 @@ export function Navbar({ homePath = '' }: { homePath?: string }) {
                 ))}
               </ul>
               <div className="mt-10 flex flex-col gap-3">
-                <CtaLink href={homeAnchor('#contact')}>Discuss a Project</CtaLink>
+                <CtaLink href={homeAnchor('#contact')}>Enquire About a Project</CtaLink>
               </div>
             </nav>
           </motion.div>

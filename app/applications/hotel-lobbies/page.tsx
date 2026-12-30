@@ -4,7 +4,7 @@ import { Navbar } from '@/components/navbar'
 import { Footer } from '@/components/contact'
 
 export const metadata: Metadata = {
-  title: 'Hotel Lobbies | Vivek Ranganath',
+  title: 'Hotel Lobbies | Creative Spaces',
   description:
     'Site-specific murals, sculptures, paintings and installations for hotel lobbies and hospitality spaces.',
 }

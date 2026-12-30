@@ -4,7 +4,7 @@ import { Navbar } from '@/components/navbar'
 import { Footer } from '@/components/contact'
 
 export const metadata: Metadata = {
-  title: 'Industrial Campuses | Vivek Ranganath',
+  title: 'Industrial Campuses | Creative Spaces',
   description:
     'Monumental sculptures, site-specific murals and durable installations created for factories, logistics centres and industrial campuses.',
 }

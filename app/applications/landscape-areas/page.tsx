@@ -4,7 +4,7 @@ import { Navbar } from '@/components/navbar'
 import { Footer } from '@/components/contact'
 
 export const metadata: Metadata = {
-  title: 'Landscape Areas | Vivek Ranganath',
+  title: 'Landscape Areas | Creative Spaces',
   description:
     'Site-responsive sculptures, garden works and outdoor installations created for landscapes shaped by nature, architecture and human movement.',
 }

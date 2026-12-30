@@ -4,7 +4,7 @@ import { Navbar } from '@/components/navbar'
 import { Footer } from '@/components/contact'
 
 export const metadata: Metadata = {
-  title: 'Luxury Residences | Vivek Ranganath',
+  title: 'Luxury Residences | Creative Spaces',
   description:
     'Bespoke murals, sculptural works and spatial art for luxury residences, created in dialogue with architecture, materials and light.',
 }

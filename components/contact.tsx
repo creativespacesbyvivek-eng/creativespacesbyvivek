@@ -70,7 +70,7 @@ export function Footer({ homePath = '' }: { homePath?: string }) {
       <div className="mx-auto max-w-[1600px] px-5 py-16 md:px-10 xl:px-14">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5">
-            <Image src={images.logo} alt="Vivek Ranganath" width={437} height={103} className="h-10 w-auto" />
+            <Image src={images.logo} alt="Creative Spaces" width={2070} height={760} className="h-16 w-auto max-w-[220px] object-contain object-left" />
             <p className="mt-6 max-w-xs text-sm leading-relaxed text-warm-grey">
               Site-specific sculptures, murals and art installations for architectural environments.
             </p>
@@ -112,7 +112,7 @@ export function Footer({ homePath = '' }: { homePath?: string }) {
           </div>
         </div>
         <div className="mt-16 flex flex-col gap-3 border-t border-charcoal/15 pt-6 text-xs text-warm-grey md:flex-row md:justify-between">
-          <p>© {new Date().getFullYear()} Vivek Ranganath. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Creative Spaces. All rights reserved.</p>
           <p>{contact.location}</p>
         </div>
       </div>

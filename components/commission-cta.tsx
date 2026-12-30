@@ -18,7 +18,7 @@ export function CommissionCta() {
                 id="commission-title"
                 className="font-serif text-[clamp(2.75rem,6vw,6.25rem)] leading-[0.95] font-light text-balance"
               >
-                Commission a <span className="italic">signature artwork.</span>
+                Let&apos;s create something <span className="italic">meaningful.</span>
               </h2>
             </Reveal>
             <Reveal delay={0.2}>
