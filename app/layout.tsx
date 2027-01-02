@@ -42,13 +42,13 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_IN',
     siteName: 'Creative Spaces',
-    images: [{ url: '/images/creative-spaces-gold-corner-logo.png', width: 2070, height: 760, alt: 'Creative Spaces logo' }],
+    images: [{ url: '/images/header-logo.png', width: 2172, height: 724, alt: 'Creative Spaces by Vivek Ranganath' }],
   },
   twitter: {
     card: 'summary_large_image',
     title,
     description,
-    images: ['/images/creative-spaces-gold-corner-logo.png'],
+    images: ['/images/header-logo.png'],
   },
   icons: {
     icon: [

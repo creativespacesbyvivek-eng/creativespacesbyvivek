@@ -37,16 +37,16 @@ export function Navbar({ homePath = '' }: { homePath?: string }) {
       <div className="mx-auto flex h-[72px] max-w-[1600px] items-center justify-between gap-4 px-5 md:h-[92px] md:px-10">
         <a
           href={homeAnchor('#home')}
-          className="flex h-full w-[150px] shrink-0 items-center md:w-[220px]"
+          className="flex h-full w-[170px] shrink-0 items-center md:w-[240px]"
           aria-label="Creative Spaces — back to top"
         >
           <Image
             src={images.logo}
-            alt="Creative Spaces"
-            width={2070}
-            height={760}
+            alt="Creative Spaces by Vivek Ranganath"
+            width={2172}
+            height={724}
             priority
-            className="h-[54px] w-[150px] object-contain object-left md:h-[78px] md:w-[220px]"
+            className="h-[56px] w-[170px] object-contain object-left md:h-[80px] md:w-[240px]"
           />
         </a>
 

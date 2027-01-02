@@ -145,7 +145,7 @@ export const images = {
   about: '/images/about-artwork-final.png',
   portrait: '/images/artist-portrait.png',
   approach: '/images/approach.png',
-  logo: '/images/creative-spaces-gold-corner-logo.png',
+  logo: '/images/header-logo.png',
 }
 
 export const heroStats = [
